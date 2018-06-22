@@ -1,10 +1,12 @@
 ## The context
-For this tutorial, let's say you have a custom test automation framework that supports writing BDD style acceptance tests. It has custom annotations, naming conventions, structure, etc.
+As a base context for this tutorial, let's say you have a custom test automation framework that supports writing BDD style acceptance tests. It has custom annotations, naming conventions, structure, etc.
 
 Let's say that it supports running Selenium WebDriver based tests as well.
 
 Running BDD style tests, one needs a Gherkin file (with *.feature* extension), a test class that is associated with the execution of the Gherkin file's contents, also one or more step definition classes for providing
 step definition methods for the feature file.
+
+I may switch context and topic to something else for certain example to better suit the need of those, but it will be stated explicitly.
 
 ## Your first template
 If you have automation in place and there are a bunch of test classes, there is at least some form of naming convention put in place on the project. One might be that test classes need to have *Feature* postfix,
