@@ -2,4 +2,5 @@
 
 - [Introduction](/picimako/intellij-inspections/wiki/introduction)
 - [Limitations and caveats](/picimako/intellij-inspections/wiki/limitations)
+- [Enable custom templates](/picimako/intellij-inspections/wiki/enable-templates)
 - [Tutorial context and first example](/picimako/intellij-inspections/wiki/first-example)
