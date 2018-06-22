@@ -1,7 +1,7 @@
 ## The context
 For this tutorial, let's say you have a custom test automation framework that supports writing BDD style acceptance tests. It has custom annotations, naming conventions, structure, etc.
 
-Let's say that it also supports running Selenium WebDriver based tests as well.
+Let's say that it supports running Selenium WebDriver based tests as well.
 
 Running BDD style tests, one needs a Gherkin file (with *.feature* extension), a test class that is associated with the execution of the Gherkin file's contents, also one or more step definition classes for providing
 step definition methods for the feature file.
