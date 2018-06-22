@@ -13,3 +13,5 @@ This tutorial contains only Java specific examples. Tutorials about other langua
 To get a bit more familiar you might want to go through the official documentation, especially the second one, which will be useful to understand what each of the configuration options mean:
 - https://www.jetbrains.com/help/idea/structural-search-and-replace.html
 - https://www.jetbrains.com/help/idea/structural-search-and-replace-dialogs.html
+
+**Next:** [Limitations and caveats](/picimako/intellij-inspections/wiki/Limitations-and-caveats)
