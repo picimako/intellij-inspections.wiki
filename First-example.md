@@ -47,3 +47,5 @@ Now you just need to save your template, give it a meaningful description, and y
 
 One final note for this section: you want to make sure you give your template a descriptive name, since when an issue is found and something is highlighted, hovering the mouse over that highlight displays the description given
 for that template.
+
+**Previous:** [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
