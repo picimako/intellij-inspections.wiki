@@ -1,5 +1,3 @@
-# Introduction
-
 IntelliJ IDEA's Structural Search and Replace Templates are wonderful things. A project coding convention can be extended with them, or maybe even established on them, also it can signal bad practices or incorrect usages of library and framework options.
 
 Using them can prevent issues way before the change is even committed into version control, and can save time later of investigating problems.
