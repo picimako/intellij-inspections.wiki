@@ -30,7 +30,7 @@ Each variable automatically appears in the **Edit Variables...** dialog.
 
 In this template, the `$Class$` variable is already defined, which represents the name of the class. The empty class body doesn't mean an actual body, but instead that it doesn't matter what is in the class. It can be empty, or a thousand lines long.
 
-So to validate the name of the classes, a pattern needs to be defined for the `$Class$` variable, for which you need to free your inner regex expert self.
+So to validate the names of the classes, a pattern needs to be defined for the `$Class$` variable, for which you need to free your inner regex expert self.
 
 Signaling of a code issue happens when all the criteria set in the template are met. Considering this, the class name's criteria needs to be that it doesn't end with *Feature*. Here is a possible regex to match against that:
 ```
@@ -44,6 +44,8 @@ There are a few other settings as well in this dialog. Just to give you a short 
 - *This variable is target of the search* being ticked means that IntelliJ will highlight that part of the template in case of a match
 
 Now you just need to save your template, give it a meaningful description, and you are good to go. Make sure to test that it indeed signals class names that don't end with the word *Feature*.
+
+At this point you might be asking *"But the project shouldn't only consist of classes with Feature postfixed names."*, and that is right. This example was just to give you a glimpse of what can be achieved. We will improve this template further along the way.
 
 One final note for this section: you want to make sure you give your template a descriptive name, since when an issue is found and something is highlighted, hovering the mouse over that highlight displays the description given
 for that template.
