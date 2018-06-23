@@ -1,4 +1,4 @@
-## IntelliJ Structrual Search and Replace Templates tutorial
+## IntelliJ Structural Search and Replace Templates tutorial
 
 - [Introduction](/picimako/intellij-inspections/wiki/introduction)
 - [Limitations and caveats](/picimako/intellij-inspections/wiki/Limitations-and-caveats)
