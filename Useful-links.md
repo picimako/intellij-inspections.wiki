@@ -1,6 +1,7 @@
 ## Websites
 - [regular-expressions.info](https://www.regular-expressions.info) - A great site to learn about regular expressions.
 - [regex101.com](https://regex101.com) - An easy to use regex tester.
+- [JetBrains issue tracker](https://youtrack.jetbrains.com/issues)
 
 ## Articles
 ### Official documentation about Structural Search
