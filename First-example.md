@@ -40,6 +40,8 @@ Signaling of a code issue happens when all the criteria set in the template are 
 ```
 meaning anything, not followed by *Feature* at the end of the class name.
 
+You can simply paste this value to the **Text/Regex** field under the **Text constraints** section.
+
 There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too):
 - Having both **Minimum count** and **Maximum count** at 1 means that there is only one ... (TODO)
 - The script `!__context__.interface && !__context__.enum` validates that the inspected class is not an interface and not an enum
@@ -53,3 +55,4 @@ One final note for this section: you want to make sure you give your template a 
 for that template.
 
 **Previous:** [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
+**Next:** [Annotation](https://github.com/picimako/intellij-inspections/wiki/Annotation)
