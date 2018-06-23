@@ -36,3 +36,5 @@ Since we still want to find class names that doesn't end with *Feature*, we can 
 
 ### Finalization
 If you want to make sure that this template is only applied to classes, you need to manually insert the script from the first example: `!__context__.interface && !__context__.enum`, because the template used this time doesn't have it by default.
+
+**Previous: [First example](https://github.com/picimako/intellij-inspections/wiki/First-example)**
