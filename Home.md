@@ -6,4 +6,5 @@
 - [Tutorial context and first example](/picimako/intellij-inspections/wiki/first-example)
 - [Annotation criteria](/picimako/intellij-inspections/wiki/annotation)
 
+## Related articles and websites
 - [Related articles and websites](/picimako/intellij-inspections/wiki/articles)
