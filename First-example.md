@@ -42,6 +42,8 @@ meaning anything, not followed by *Feature* at the end of the class name.
 
 You can simply paste this value to the **Text/Regex** field under the **Text constraints** section.
 
+> The expression `(?<!a)b` is called Negative Lookbehind. You can find some details about it [here](https://www.regular-expressions.info/lookaround.html).
+
 There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too):
 - Having both **Minimum count** and **Maximum count** at 1 means that there is only one ... (TODO)
 - The script `!__context__.interface && !__context__.enum` validates that the inspected class is not an interface and not an enum
