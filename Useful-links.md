@@ -8,4 +8,6 @@
 - [Structural Search and Replace](https://www.jetbrains.com/help/idea/structural-search-and-replace.html) - Overview of Structural Search and Replace
 - [Structural Search and Replace Dialogs](https://www.jetbrains.com/help/idea/structural-search-and-replace-dialogs.html) - Details about the built-in wizard.
 - [A document from 2006 about such templates](https://www.jetbrains.com/idea/docs/ssr.pdf)
+
+### Other links
 - [Stackoverflow search for 'intellij structural search'](https://stackoverflow.com/search?tab=Relevance&pagesize=50&q=intellij%20structural%20search)
