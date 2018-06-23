@@ -41,7 +41,7 @@ Signaling of a code issue happens when all the criteria set in the template are 
 meaning anything, not followed by *Feature* at the end of the class name.
 
 There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too):
-- Having both Minimum count and Maximum count at 1 mean that there is only one ... (TODO)
+- Having both **Minimum count** and **Maximum count** at 1 means that there is only one ... (TODO)
 - The script `!__context__.interface && !__context__.enum` validates that the inspected class is not an interface and not an enum
 - *This variable is target of the search* being ticked means that IntelliJ will highlight that part of the template in case of a match
 
