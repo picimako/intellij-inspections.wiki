@@ -9,5 +9,12 @@
 - [Structural Search and Replace Dialogs](https://www.jetbrains.com/help/idea/structural-search-and-replace-dialogs.html) - Details about the built-in wizard.
 - [A document from 2006 about such templates](https://www.jetbrains.com/idea/docs/ssr.pdf)
 
-### Other links
+### From Stackoverflow
+- [Get annotation parameter with IntelliJ IDEA structural search](https://stackoverflow.com/questions/15385707/get-annotation-parameter-with-intellij-idea-structural-search)
+- [Finding Annotations in IntelliJ IDEA](https://stackoverflow.com/questions/3608712/finding-annotations-in-intellij-idea)
+- [Use IntelliJ structural search to replace field and its expression with new field](https://stackoverflow.com/questions/35064107/use-intellij-structural-search-to-replace-field-and-its-expression-with-new-fiel)
+- [How do I search and replace structurally in Intellij](https://stackoverflow.com/questions/808443/how-do-i-search-and-replace-structurally-in-intellij)
 - [Stackoverflow search for 'intellij structural search'](https://stackoverflow.com/search?tab=Relevance&pagesize=50&q=intellij%20structural%20search)
+
+### Others
+- [Applying IDE Inspections to Custom Java Annotations](http://marxsoftware.blogspot.com/2015/11/applying-custom-java-annotations-ide.html) - from *marxsoftware*
