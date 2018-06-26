@@ -4,7 +4,7 @@
 - [Limitations and caveats](/picimako/intellij-inspections/wiki/Limitations-and-caveats)
 - [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
 - [Tutorial context and first example](/picimako/intellij-inspections/wiki/first-example)
-- [Annotation criteria](/picimako/intellij-inspections/wiki/annotation)
+- [Annotation criteria](/picimako/intellij-inspections/wiki/Annotated-class'-name-doesn't-end-with-a-keyword)
 
 ## Related articles and websites
 - [Related articles and websites](/picimako/intellij-inspections/wiki/Useful-links)
