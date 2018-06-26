@@ -1,4 +1,3 @@
-## Annotated class' name doesn't end with Feature
 Our test automation framework somehow needs to know about what kind of classes it can execute. For that purpose we can say that executable Feature classes are annotated with a custom `@Feature` annotation to be recognized by the framework,
 besides having the *Feature postfix in class names as a naming convention.
 
