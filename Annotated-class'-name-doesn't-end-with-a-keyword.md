@@ -1,7 +1,7 @@
 Our test automation framework somehow needs to know about what kind of classes it can execute. For that purpose we can say that executable Feature classes are annotated with a custom `@Feature` annotation to be recognized by the framework,
 besides having the *Feature postfix in class names as a naming convention.
 
-That annotation may be placed in the `com.taf.bdd.annotation` package.
+That annotation may be placed in the `examples.gherkin.annotation` package.
 
 To apply our inspection only to actual Feature classes, we will add another criteria to narrow down the classes examined.
 We can leverage the existing templates, and use the one named *annotated classes*:
@@ -14,14 +14,14 @@ class $Class$ {}
 In this template there is another variable, `$Annotation$`, for the class level annotation, which we will be able to configure in the *Edit Variables* dialog.
 
 So to make sure that only actual executable Feature classes are inspected, we need to define the annotation. The trick here, compared to the class name variable, is that
-this time you need to specify the reference of the annotation (`com.taf.bdd.annotation.Feature`) and not just its name (Feature).
+this time you need to specify the reference of the annotation (`examples.gherkin.annotation.Feature`) and not just its name (Feature).
 
 Thus, the **Text/regex** field will have this value:
 ```
-com\.taf\.bdd\.annotation\.Feature
+examples\.gherkin\.annotation\.Feature
 ```
 
-Notice the escaping of dots. Though packages in Java are always separated by dots, escaping them makes it a bit more fail-proof, not allowing values like `com-taf.bdd:annotation=Feature`.
+Notice the escaping of dots. Though packages in Java are always separated by dots, escaping them makes it a bit more fail-proof, not allowing values like `examples-gherkin:annotation=Feature`.
 
 > TIP: if you are not sure whether your regex is correct, you can quickly check it via the light bulb icon appearing at the left hand side of the field.
 
