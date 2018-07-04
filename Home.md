@@ -5,7 +5,7 @@
 - [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
 - [Tutorial context and first example](/picimako/intellij-inspections/wiki/first-example)
 - [Annotated class' name doesn't end with a keyword](/picimako/intellij-inspections/wiki/Annotated-class'-name-doesn't-end-with-a-keyword)
-- [Class, having name ending with Feature, is not annotated as Feature](/picimako/intellij-inspections/wiki/something)
+- [Class, having name ending with Feature, is not annotated as Feature](/picimako/intellij-inspections/wiki/Class,-having-name-ending-with-Feature,-is-not-annotated-as-Feature)
 
 ## Related articles and websites
 - [Related articles and websites](/picimako/intellij-inspections/wiki/Useful-links)
