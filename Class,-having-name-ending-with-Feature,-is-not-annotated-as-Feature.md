@@ -1,5 +1,5 @@
 You might also want to check for the opposite that we did in the last section.
-It may not be enough to check whether a class having an annotation applied doesn't have a certain name, but but also that a class with a certain name doesn't have a necessary annotation applied.
+It may not be enough to check whether a class having an annotation applied doesn't have a certain name, but also that a class with a certain name doesn't have a necessary annotation applied.
 
 For this example we are again using the *annotated classes* predefined template.
 
