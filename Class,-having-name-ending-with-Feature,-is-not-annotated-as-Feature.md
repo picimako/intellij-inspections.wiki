@@ -9,14 +9,18 @@ examples\.gherkin\.annotation\.Feature
 ```
 However there are two differences this time. First, let's see the one that may be easier.
 
+### Class name pattern
 Since we only want to signal that a required annotation is missing, when the class name ends with Feature, we need to construct that pattern accordingly. A viable solution is:
 ```
 .*Feature$
 ```
 
+This regex pattern might be optimized, but for now this seems to be one of, if not the, simplest one.
+
+### Minimum/maximum variable counts
 The second difference is that we need to validate that the annotation is missing. For that we can use the **Minimum count** and **Maximum count** fields in the *Edit Variables* dialog, for the *Annotation* variable.
 
-In the last example we left it 1 and 1 by default, meaning that it can be present only once on the class. However this time we need to change both of them to 0, meaning that it is not applied on the class.
+In the last example we left it at 1 and 1 by default, meaning that it can be present only once on the class. However, this time we need to change both of them to 0, meaning that it is not applied on the class.
 
 **Previous: [Annotated class' name doesn't end with a keyword](https://github.com/picimako/intellij-inspections/wiki/Annotated-class'-name-doesn't-end-with-a-keyword)**
 **Next: Coming soon...**
