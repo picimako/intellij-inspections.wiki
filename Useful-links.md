@@ -7,6 +7,7 @@
 ### Official documentation about Structural Search
 - [Structural Search and Replace](https://www.jetbrains.com/help/idea/structural-search-and-replace.html) - Overview of Structural Search and Replace
 - [Structural Search and Replace Dialogs](https://www.jetbrains.com/help/idea/structural-search-and-replace-dialogs.html) - Details about the built-in wizard.
+- [Structural Search and Replace. Edit Variable Dialog](https://www.jetbrains.com/help/idea/structural-search-and-replace-edit-variable-dialog.html)
 - [A document from 2006 about such templates](https://www.jetbrains.com/idea/docs/ssr.pdf)
 
 ### From Stackoverflow
