@@ -4,7 +4,7 @@ There are a few limitations of the built-in template wizard:
 - More complex validations may be achievable using the wizard (maybe using Groovy scripts) but one might want to do some extra coding to be able to create them via creating an IntelliJ plugin with custom inspections.
 
 There are a few limitations of the author (me) as well:
-- I came up with the examples through trial and error, and with the help of a few articles on tackoverflow and similar places, so they may not at all be perfect and optimal (considering e.g. performance).
+- I came up with the examples through trial and error, and with the help of a few articles on Stackoverflow and similar places, so they may not at all be perfect and optimal (considering e.g. performance).
 - I am not an expert at regular expressions, so the regexes may be optimized as well.
 
 **Previous:** [Introduction](/picimako/intellij-inspections/wiki/introduction)
