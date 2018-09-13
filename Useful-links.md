@@ -15,6 +15,8 @@
 - [Use IntelliJ structural search to replace field and its expression with new field](https://stackoverflow.com/questions/35064107/use-intellij-structural-search-to-replace-field-and-its-expression-with-new-fiel)
 - [How do I search and replace structurally in Intellij](https://stackoverflow.com/questions/808443/how-do-i-search-and-replace-structurally-in-intellij)
 - [Structural Search and Replace with Groovy Script constraints](https://stackoverflow.com/questions/43622919/structural-search-and-replace-with-groovy-script-constraints)
+- [How do I use IDEA's Structural Search to find fields that miss certain annotation?](https://stackoverflow.com/questions/21727326/how-do-i-use-ideas-structural-search-to-find-fields-that-miss-certain-annotatio)
+- [How to check classes have @CompileStatic annotation?](https://stackoverflow.com/questions/50647984/how-to-check-classes-have-compilestatic-annotation/50658345#50658345)
 - [Stackoverflow search for 'intellij structural search'](https://stackoverflow.com/search?tab=Relevance&pagesize=50&q=intellij%20structural%20search)
 
 ### Others
