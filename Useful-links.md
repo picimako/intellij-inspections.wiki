@@ -18,6 +18,7 @@
 - [How do I use IDEA's Structural Search to find fields that miss certain annotation?](https://stackoverflow.com/questions/21727326/how-do-i-use-ideas-structural-search-to-find-fields-that-miss-certain-annotatio)
 - [How to check classes have @CompileStatic annotation?](https://stackoverflow.com/questions/50647984/how-to-check-classes-have-compilestatic-annotation/50658345#50658345)
 - [Stackoverflow search for 'intellij structural search'](https://stackoverflow.com/search?tab=Relevance&pagesize=50&q=intellij%20structural%20search)
+- [Stackoverflow search for tag 'structural-search'](https://stackoverflow.com/tags/structural-search/hot?filter=year)
 
 ### Others
 - [Applying IDE Inspections to Custom Java Annotations](http://marxsoftware.blogspot.com/2015/11/applying-custom-java-annotations-ide.html) - from *marxsoftware*
