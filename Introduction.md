@@ -6,6 +6,8 @@ Replace Templates, also have the option to offer better, more optimal solutions 
 
 This wiki is meant to contain single, independently usable tutorials for creating inspections for various issues. Also it is ordered in a way (where possible) to be able to go through them as from simpler to more difficult solutions. Its aim is that you can get familiar with the capabilities of the built-in form based templates (not the plugin based ones) and to give some basis to help you create your own templates.
 
+Certain chapters of this tutorial may use things from other chapters as references but it will always be linked for easy access.
+
 All the examples can be found in this repository and they (some of them with a slight change) can be used right away.
 
 This tutorial contains only Java specific examples. Tutorials about other languages will come later (if ever, depending on free time).
