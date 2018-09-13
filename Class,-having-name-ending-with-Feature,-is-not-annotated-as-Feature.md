@@ -26,5 +26,13 @@ The second difference is that we need to validate that the annotation is missing
 
 In the last example we left it at 1 and 1 by default, meaning that it can be present only once on the class. However, this time we need to change both of them to 0, meaning that it is not applied on the class.
 
+TODO
+```xml
+<searchConfiguration name="Class, havig name ending with Feature, is not annotated as Feature." text="@$Annotation$( )&#10;class $Class$ {}" recursive="false" caseInsensitive="true" type="JAVA">
+    <constraint name="Annotation" regexp="examples\.gherkin\.annotation\.Feature" minCount="0" maxCount="0" within="" contains="" />
+    <constraint name="Class" regexp=".*Feature$" target="true" within="" contains="" />
+</searchConfiguration>
+```
+
 **Previous: [Annotated class' name doesn't end with a keyword](https://github.com/picimako/intellij-inspections/wiki/Annotated-class'-name-doesn't-end-with-a-keyword)**
 **Next: Coming soon...**
