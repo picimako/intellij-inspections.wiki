@@ -1,34 +1,32 @@
 ## The context
-As a base context for this tutorial, let's say you have a custom test automation framework that supports writing BDD style acceptance tests. It has custom annotations, naming conventions, structure, etc.
+As a context for this tutorial, let's say you have a custom test automation framework that supports writing BDD style acceptance tests. It has custom annotations, naming conventions, structure, etc.
 
 Running BDD style tests, one needs a Gherkin file (with *.feature* extension), a test class that is associated with the execution of the Gherkin file's contents, also one or more step definition classes for providing
 step definition methods for the feature file.
 
-I may switch context and topic to something else for certain example to better suit the need of those, but it will be stated explicitly.
-
-## Your first template
+## Creating the template
 If you have automation in place and there are a bunch of test classes, there is at least some form of naming convention put in place on the project. One might be that test classes need to have *Feature* postfix,
 e.g. `SearchResultsFeature.java`, since we are talking about BDD features.
 
-Some developers always forget about this rule, and you want to prevent committing incorrectly named files to pull requests, and save time reminding them.
+Some developers may forget about this rule, and you want to prevent committing incorrectly named files to pull requests, and save time reminding them.
 
 First, let's just create a simple signal for classes being named incorrectly, then later we can also provide an option to fix them.
 
-For that, at the right side of the aforementioned pane, click the green + icon, and *Add Search Template...*.
+For that, at the right side of the pane mentioned in the [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates) article, click the green + icon, and *Add Search Template...*.
 
 You can find details about the functionality of each fields at https://www.jetbrains.com/help/idea/structural-search-and-replace-dialogs.html.
 
-I encourage you to use the *Existing Templates...*, it can save you time and energy not needing to think about how the hell a certain thing needs to be implemented.
+I encourage using the *Existing Templates...*, it can save you time and energy not needing to think about how the hell a certain thing needs to be implemented.
 
-In this first example, since we want to validate the names of classes, choose the **classes** template. It should look like this:
+In this example, since we want to validate the names of classes, choose the **classes** template. It should look like this:
 ```java
 class $Class$ {}
 ```
 
-Variables in these templates can be defined with any names enclosed by two **$** signs. The built in ones are lowercase with uppercase first letter. I usually define them as all uppercase, so that they are more distinguishable.
+Variables in these templates can be defined with any names enclosed by two **$** signs. The built-in ones are lowercase with uppercase first letter. I usually define them as all uppercase, so that they are more distinguishable.
 Each variable automatically appears in the **Edit Variables...** dialog.
 
-In this template, the `$Class$` variable is already defined, which represents the name of the class. The empty class body doesn't mean an actual body, but instead that it doesn't matter what is in the class. It can be empty, or a thousand lines long.
+In this template, the `$Class$` variable is already defined, which represents the name of the class. The empty class body doesn't mean an actual body, but instead that it doesn't matter what the class contains. It can be empty, or a thousand lines long.
 
 So to validate the names of the classes, a pattern needs to be defined for the `$Class$` variable, for which you need to free your inner regex expert self.
 
@@ -42,8 +40,15 @@ You can simply paste this value to the **Text/Regex** field under the **Text con
 
 > The expression `(?<!a)b` is called Negative Lookbehind. You can find some details about it [here](https://www.regular-expressions.info/lookaround.html).
 
-There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too):
-- Having both **Minimum count** and **Maximum count** at 1 means that there is only one ... (TODO)
+There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too later):
+- The **Minimum count** and **Maximum count** fields are defined as the following:
+    > Number of occurrences defines how many sequential elements (in a parameter, declaration or statement list) a variable can include and whether a variable is required to be present in a pattern or not.
+
+    In my understanding, since our regex is defined in a way that it restricts the template to the end of the class name,
+    having them at 1, 1 is perfect for the template to work.
+    It wouldn't have any difference if the minimum count gets decreased or the maximum count gets increased (e.g. 0, 1 or 1, 2 respectively),
+    however if you increase both the minimum and maximum counts e.g. to 2, 2 (2, 1 wouldn't make much sense) it won't find a match for class names not ending with the Feature keyword.
+
 - The script `!__context__.interface && !__context__.enum` validates that the inspected class is not an interface and not an enum
 - *This variable is target of the search* being ticked means that IntelliJ will highlight that part of the template in case of a match
 
@@ -51,7 +56,7 @@ Now you just need to save your template, give it a meaningful description, and y
 
 At this point you might be asking *"But the project shouldn't only consist of classes with Feature postfixed names."*, and that is right. This example was just to give you a glimpse of what can be achieved. We will improve this template further along the way.
 
-One final note for this section: you want to make sure you give your template a descriptive name, since when an issue is found and something is highlighted, hovering the mouse over that highlight displays the description given
+One final note for this section: you want to make sure you give your template a descriptive name, since when an issue is found and a part of the code is highlighted, hovering the mouse over that highlight displays the description given
 for that template.
 
 **Previous:** [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
