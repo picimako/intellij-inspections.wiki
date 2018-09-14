@@ -23,6 +23,8 @@ In this example, since we want to validate the names of classes, choose the **cl
 class $Class$ {}
 ```
 
+![editor](Class-name-doesn't-end-with-a-certain-keyword/Class_name_doesn't_end_with_a_certain_keyword_Editor.PNG)
+
 Variables in these templates can be defined with any names enclosed by two **$** signs. The built-in ones are lowercase with uppercase first letter. I usually define them as all uppercase, so that they are more distinguishable.
 Each variable automatically appears in the **Edit Variables...** dialog.
 
@@ -40,7 +42,9 @@ You can simply paste this value to the **Text/Regex** field under the **Text con
 
 > The expression `(?<!a)b` is called Negative Lookbehind. You can find some details about it [here](https://www.regular-expressions.info/lookaround.html).
 
-There are a few other settings as well in this dialog. Just to give you a short explanation about them (since I will give you specific examples working with them too later):
+![editor](Class-name-doesn't-end-with-a-certain-keyword/Class_name_doesn't_end_with_a_certain_keyword_Edit_variables.PNG)
+
+There are a few other settings as well in this dialog. Just to give you a short explanation about them (I will give specific examples working with them too later):
 - The **Minimum count** and **Maximum count** fields are defined as the following:
     > Number of occurrences defines how many sequential elements (in a parameter, declaration or statement list) a variable can include and whether a variable is required to be present in a pattern or not.
 
@@ -53,6 +57,10 @@ There are a few other settings as well in this dialog. Just to give you a short 
 - *This variable is target of the search* being ticked means that IntelliJ will highlight that part of the template in case of a match
 
 Now you just need to save your template, give it a meaningful description, and you are good to go. Make sure to test that it indeed signals class names that don't end with the word *Feature*.
+
+The actual code highlight looks like below:
+
+![editor](Class-name-doesn't-end-with-a-certain-keyword/Class_name_doesn't_end_with_a_certain_keyword_Highlight.png)
 
 At this point you might be asking *"But the project shouldn't only consist of classes with Feature postfixed names."*, and that is right. This example was just to give you a glimpse of what can be achieved. We will improve this template further along the way.
 
