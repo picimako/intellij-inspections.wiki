@@ -55,4 +55,4 @@ One final note for this section: you want to make sure you give your template a 
 for that template.
 
 **Previous:** [Enable custom templates](/picimako/intellij-inspections/wiki/Enable-custom-templates)
-**Next:** [Class, having name ending with Feature, is not annotated as Feature](https://github.com/picimako/intellij-inspections/wiki/Class,-having-name-ending-with-Feature,-is-not-annotated-as-Feature)
+**Next:** [Annotated class' name doesn't end with a keyword](https://github.com/picimako/intellij-inspections/wiki/Annotated-class'-name-doesn't-end-with-a-keyword)
