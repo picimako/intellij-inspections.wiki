@@ -23,3 +23,4 @@
 
 ### Others
 - [Applying IDE Inspections to Custom Java Annotations](http://marxsoftware.blogspot.com/2015/11/applying-custom-java-annotations-ide.html) - from *marxsoftware*
+- [IntelliJ Gem: Structural Search](http://nadavc.github.io/posts/structural-search-in-intellij/) - from *nadavc.github.io*
